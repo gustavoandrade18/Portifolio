@@ -1,28 +1,44 @@
+const detailToggles = document.querySelectorAll(".detalhes-texto");
 
-const detalhes = document.querySelectorAll(".detalhes-texto");
+detailToggles.forEach(toggle => {
+  toggle.addEventListener("click", () => {
+    const card = toggle.closest(".project-card-full, .projeto-card");
+    const details = card?.querySelector(".project-card-full__details, .projeto-detalhes");
 
-detalhes.forEach(p => {
-  p.addEventListener("click", (event) => {
+    if (!card || !details) return;
 
-    // O pai do p é o card, então muda ele
-    const card = p.closest(".projeto-card");
-    if (card) {
-      card.classList.toggle("ativo");
-    }
+    const isOpen = !details.hasAttribute("hidden");
+    details.toggleAttribute("hidden", isOpen);
+    card.classList.toggle("is-open", !isOpen);
+    card.classList.toggle("ativo", !isOpen);
+    toggle.setAttribute("aria-expanded", String(!isOpen));
   });
 });
-  // Zoom de imagens
-  const overlay = document.getElementById('imageOverlay');
-  const zoomedImage = document.getElementById('zoomedImage');
-  const zoomables = document.querySelectorAll('.zoomable');
 
-  zoomables.forEach(img => {
-    img.addEventListener('click', () => {
-      zoomedImage.src = img.src;
-      overlay.style.display = 'flex';
+// Zoom de imagens
+const overlay = document.getElementById("imageOverlay");
+const zoomedImage = document.getElementById("zoomedImage");
+const zoomables = document.querySelectorAll(".zoomable");
+
+if (overlay && zoomedImage) {
+  const closeOverlay = () => {
+    overlay.classList.remove("is-visible");
+    overlay.style.display = "";
+    zoomedImage.src = "";
+  };
+
+  zoomables.forEach(image => {
+    image.addEventListener("click", () => {
+      zoomedImage.src = image.src;
+      zoomedImage.alt = image.alt;
+      overlay.classList.add("is-visible");
     });
   });
 
-  overlay.addEventListener('click', () => {
-    overlay.style.display = 'none';
+  overlay.addEventListener("click", closeOverlay);
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && overlay.classList.contains("is-visible")) {
+      closeOverlay();
+    }
   });
+}

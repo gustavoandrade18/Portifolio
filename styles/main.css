@@ -96,7 +96,7 @@ header.site-header{position:fixed;inset:0 0 auto 0;z-index:60}
   transform:translate(var(--misprint-offset),var(--misprint-offset));
 }
 .hero-title:hover{filter:drop-shadow(0 6px 10px rgba(230,0,18,0.25))}
-.hero-sub{font-size:1.05rem;color:#f3e9b7;margin-top:.6rem;position:relative;z-index:2}
+.hero-sub{font-size:1.05rem;color:#f3e9b7;margin-top:1.2rem;position:relative;z-index:2}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem;position:relative;z-index:2}
 .btn{
   display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.15rem;border:3px solid var(--p5r-red);
@@ -161,6 +161,7 @@ main{padding:1rem 0}
 .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:1.5rem}
 .project-card{
   background:linear-gradient(180deg,#1c0709 0%,#0d0303 100%);padding:1rem;border:3px solid var(--p5r-red);
+  padding:1rem;
   clip-path:polygon(0 0,100% 0,100% 85%,85% 100%,0 100%);
   transition:transform var(--transition-fast),box-shadow var(--transition-fast);
   position:relative;overflow:visible;
