@@ -4,7 +4,7 @@
 /* ---------- Page shell ---------- */
 .projects-page {
   min-height: 100vh;
-  padding: 7rem 1rem 2rem;
+  padding: 2rem 1rem 2rem;
 }
 
 .projects-header,
@@ -41,6 +41,20 @@
   margin: 0 0 .35rem;
   color: #f3e9b7;
   line-height: 1.6;
+}
+
+.projects-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 1rem;
+  color: var(--p5r-gold);
+  border-left: 4px solid var(--p5r-red);
+  background: rgba(8, 2, 3, .8);
+}
+
+.projects-status--error {
+  color: var(--p5r-white);
+  border-color: var(--p5r-gold);
 }
 
 /* ---------- Gallery ---------- */
@@ -169,6 +183,10 @@
 .project-card-full.is-open .project-card-full__details {
   display: block;
   animation: project-reveal 180ms ease-out both;
+}
+
+.project-card-full__details[hidden] {
+  display: none;
 }
 
 @keyframes project-reveal {
