@@ -102,6 +102,84 @@
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/gustavoandrade18/Batalha-Naval" }
       ]
+    },
+    {
+      "title": "Plataforma de Triagem Clínica — Síndrome do X Frágil",
+      "label": "Plataforma de Triagem Clínica",
+      "cover": "Imagens/projeto6/landing-page.png",
+      "coverAlt": "Página inicial da plataforma de triagem clínica para Síndrome do X Frágil",
+      "paragraphs": [
+        "Sistema web desenvolvido para o <strong>Instituto Buko Kaesemodel</strong>, voltado à gestão de prontuários, cadastro de profissionais e apoio à triagem clínica da Síndrome do X Frágil. A plataforma organiza o fluxo de informações e avaliações, sem substituir a confirmação diagnóstica realizada por profissionais e exames específicos.",
+        "A aplicação conta com controle de acesso por perfis, cadastro de pacientes, responsáveis e dependentes, questionário dinâmico baseado em árvore de decisão, histórico de avaliações e relatórios preparados para impressão. Também inclui listagens paginadas no servidor para manter o desempenho com grandes volumes de registros.",
+        "O projeto foi construído com <strong>HTML, CSS, JavaScript, PHP e MySQL/MariaDB</strong>, em uma arquitetura com interface SPA e APIs RESTful. Para proteger dados sensíveis, utiliza criptografia em repouso, senhas protegidas com bcrypt, prepared statements, validações no front-end e back-end, tokens de autenticação e armazenamento seguro de imagens.",
+        "<strong>Equipe:</strong> Gustavo Andrade, Camylle Araujo, João Rafael, Livia Zibe e Sava."
+      ],
+      "lists": [
+        {
+          "heading": "Principais recursos:",
+          "items": [
+            "Controle de acesso por níveis para profissionais e administradores",
+            "Prontuário eletrônico com cadastro de pacientes e responsáveis",
+            "Triagem guiada por questionário dinâmico",
+            "Histórico de avaliações e relatórios para impressão",
+            "Paginação no servidor e upload protegido de imagens"
+          ]
+        },
+        {
+          "heading": "Práticas de segurança aplicadas:",
+          "items": [
+            "Criptografia AES-256-CBC para dados pessoais e registros clínicos",
+            "Hash de senhas com PASSWORD_BCRYPT",
+            "Prepared statements para prevenção de SQL Injection",
+            "Autenticação por tokens com expiração programada"
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Repositório", "url": "https://github.com/gustavoandrade18/siteCromossomoFragil" },
+        { "label": "Aplicação publicada", "url": "https://sxf-exedbfh8daafehba.mexicocentral-01.azurewebsites.net/index.html" }
+      ],
+      "screenshots": [
+        { "src": "Imagens/projeto6/triagem.png", "alt": "Tela inicial da triagem da Síndrome do X Frágil" },
+        { "src": "Imagens/projeto6/gestao-usuarios.png", "alt": "Tela de gerenciamento de usuários da plataforma" }
+      ]
+    },
+    {
+      "title": "Dália — Bot de Discord com IA Local",
+      "label": "Dália — IA Local",
+      "cover": "Imagens/projeto7/dalia-discord.png",
+      "coverAlt": "Ícone do Discord usado como capa do projeto Dália",
+      "paragraphs": [
+        "Bot para Discord desenvolvido como projeto pessoal de estudo, integrando uma IA generativa executada localmente. A Dália utiliza o <strong>Llama 3.1 8B</strong> por meio do <strong>Ollama</strong>, permitindo conversas no servidor sem depender de APIs pagas de IA.",
+        "O bot oferece comandos básicos e um modo de chat contínuo por canal. Nesse modo, cada canal mantém sua própria memória de conversa, isolada dos demais, para preservar o contexto das mensagens e tornar as respostas mais coerentes ao longo da interação.",
+        "A personalidade da Dália é definida por um <strong>system prompt</strong> personalizado, que orienta o comportamento e o estilo das respostas. O projeto foi desenvolvido em <strong>Python</strong> e explora integração com bots de Discord, modelos de linguagem locais e gerenciamento de contexto conversacional.",
+        "A próxima evolução planejada é a comunicação por voz em chamadas, combinando transcrição com Whisper, processamento pelo modelo local e resposta falada no canal de voz."
+      ],
+      "lists": [
+        {
+          "heading": "Recursos implementados:",
+          "items": [
+            "Comandos 69 ping, 69 sobre e 69 comandos",
+            "Modo de chat contínuo ativado com 69 chat",
+            "Memória de conversa independente para cada canal",
+            "Encerramento do chat contínuo com 69 sair",
+            "Execução local do modelo de IA por meio do Ollama"
+          ]
+        },
+        {
+          "heading": "Tecnologias e conceitos explorados:",
+          "items": [
+            "Python e automação de bot para Discord",
+            "Llama 3.1 8B e Ollama para inferência local",
+            "System prompt para definição de personalidade",
+            "Memória conversacional e contexto por canal",
+            "Planejamento de integração com transcrição e síntese de voz"
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Repositório", "url": "https://github.com/gustavoandrade18/Dalia-Bot-Discord" }
+      ]
     }
   ]
 }
