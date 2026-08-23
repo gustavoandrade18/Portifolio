@@ -1,7 +1,13 @@
-/* Project gallery styles. Shared colors, fonts and motion tokens come from variables.css. */
+/* Estilos exclusivos da galeria de projetos. As cores, fontes e transições vêm de variables.css. */
 @import './variables.css';
 
-/* ---------- Page shell ---------- */
+/*
+  Os nomes seguem a convenção bloco__parte: por exemplo, .project-card-full__cover
+  é a imagem de capa dentro de .project-card-full. O sufixo .is-open representa
+  um estado adicionado pelo JavaScript quando os detalhes de um projeto são abertos.
+*/
+
+/* ---------- Estrutura da página: espaçamento geral e largura máxima do conteúdo ---------- */
 .projects-page {
   min-height: 100vh;
   padding: 2rem 1rem 2rem;
@@ -57,7 +63,7 @@
   border-color: var(--p5r-gold);
 }
 
-/* ---------- Gallery ---------- */
+/* ---------- Galeria: grade que distribui os cards de projetos em colunas responsivas ---------- */
 .projects-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
@@ -238,7 +244,7 @@
   filter: brightness(1.15);
 }
 
-/* ---------- Controls and lightbox ---------- */
+/* ---------- Controles e lightbox: botão de retorno e camada que amplia screenshots ---------- */
 .project-back {
   display: inline-flex;
   align-items: center;
@@ -292,4 +298,34 @@
   .zoomable,
   .project-back { transition: none; }
   .project-card-full.is-open .project-card-full__details { animation: none; }
+}
+
+/* ---------- Direção visual do arquivo: cabeçalho com recortes, contraste e placas inclinadas ---------- */
+.projects-page{padding:6.75rem 1rem 3rem}
+.projects-header{
+  position:relative;margin-bottom:4rem;padding:2rem 2rem 2.5rem;
+  background:linear-gradient(135deg,rgba(8,2,3,.98),rgba(74,6,12,.92));
+  border-left:8px solid var(--p5r-red);border-bottom:3px solid var(--p5r-gold);
+  clip-path:polygon(0 0,96% 0,100% 18%,100% 87%,94% 100%,0 100%);
+  box-shadow:18px 18px 0 rgba(135,3,3,.36);
+}
+.projects-header::after{
+  content:"";position:absolute;right:-2rem;top:-1rem;width:42%;height:1rem;
+  background:var(--p5r-gold);transform:skewX(-28deg) rotate(3deg);
+}
+.projects-heading{font-size:clamp(3.5rem,9vw,7.5rem)}
+.projects-intro{
+  max-width:31rem;margin:0 1rem .5rem 0;padding:1rem 1.2rem;
+  color:var(--p5r-white);background:rgba(0,0,0,.38);border-left:5px solid var(--p5r-gold);
+  font-size:clamp(1.15rem,1.7vw,1.45rem);font-weight:600;line-height:1.55;
+  transform:skewX(-4deg);
+}
+.project-card-full{
+  box-shadow:12px 14px 0 rgba(248,214,78,.82),18px 20px 0 rgba(135,3,3,.55),0 22px 45px rgba(0,0,0,.55);
+}
+
+@media (max-width:720px){
+  .projects-page{padding:7.5rem .75rem 1.5rem}
+  .projects-header{display:block;margin-bottom:3rem;padding:1.5rem 1rem 2rem}
+  .projects-intro{margin:1.25rem 0 0;padding:.8rem .9rem;font-size:1.05rem;transform:none}
 }

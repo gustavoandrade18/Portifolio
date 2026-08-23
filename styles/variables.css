@@ -1,22 +1,22 @@
-/* Variables and font imports for Persona 5 Royal inspired theme */
+/* Importa as fontes usadas na identidade visual: Bebas Neue e Anton para títulos; Inter para textos. */
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Anton&family=Inter:wght@300;400;600;700&display=swap');
 
 :root{
-  /* Core palette (aliases for clarity) */
-  --p5r-red: #870303; /* core vibrant red */
-  --p5r-red-2: #ae0000; /* accent red */
-  --p5r-black: #110606; /* darkest background */
-  --p5r-black-2: #120406; /* subtle gradient stop */
-  --p5r-gold: #F8D64E; /* gold/dourado */ 
+  /* Paleta principal reutilizada em todos os arquivos CSS. */
+  --p5r-red: #870303; /* Vermelho predominante de botões, bordas e destaques. */
+  --p5r-red-2: #ae0000; /* Vermelho mais vivo usado como acento. */
+  --p5r-black: #110606; /* Fundo escuro principal. */
+  --p5r-black-2: #120406; /* Variação escura para suavizar gradientes. */
+  --p5r-gold: #F8D64E; /* Dourado usado em etiquetas, contornos e contraste. */
   --p5r-white: #ffffff;
 
-  /* Extra tonal range so black/red areas read as gradients, not flat fills */
-  --p5r-maroon: #4a060c;      /* deep mid-tone between red and black */
-  --p5r-crimson-deep: #7c000f;/* brighter mid-tone, sits between maroon and core red */
-  --p5r-black-warm: #1c0709;  /* "black" with a red undertone, used for plates/cards */
-  --p5r-ember: #ff7a3d;       /* warm highlight glow, like the hotspot in the reference art */
+  /* Tons intermediários usados para dar profundidade aos gradientes vermelhos e pretos. */
+  --p5r-maroon: #4a060c;      /* Tom entre o vermelho e o preto. */
+  --p5r-crimson-deep: #7c000f;/* Vermelho escuro usado nas transições de cor. */
+  --p5r-black-warm: #1c0709;  /* Preto com fundo avermelhado, aplicado em cartões e placas. */
+  --p5r-ember: #ff7a3d;       /* Luz quente disponível para detalhes de destaque. */
 
-  /* Textures and overlays */
+  /* Cores e efeitos usados nas texturas de pontos, estrelas e camadas translúcidas. */
   --halftone-dot: rgba(255,255,255,0.04);
   --halftone-dark: rgba(0,0,0,0.55);
   --star-gold: rgba(248,214,78,0.9);
@@ -24,14 +24,14 @@
   --glass: rgba(255,255,255,0.03);
   --card-shadow: 0 10px 30px rgba(0,0,0,0.6);
 
-  /* Stamp / plate system (new) */
+  /* Valores compartilhados pelas etiquetas inclinadas e placas de título. */
   --stamp-bg: #170608;
   --stamp-border-outer: var(--p5r-gold);
   --stamp-border-inner: rgba(0,0,0,0.7);
   --stamp-glow: 0 0 0 3px rgba(0,0,0,.9), 0 14px 28px rgba(0,0,0,.55);
-  --misprint-offset: 3px; /* red/white text misregistration offset, P5-style */
+  --misprint-offset: 3px; /* Deslocamento que cria a sombra vermelha desalinhada dos títulos. */
 
-  /* Typography */
+  /* Famílias tipográficas usadas em títulos e textos corridos. */
   --ff-display: 'Bebas Neue', 'Anton', sans-serif;
   --ff-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
 
@@ -39,7 +39,7 @@
   --transition-fast: 180ms cubic-bezier(.2,.8,.2,1);
 }
 
-/* Utility classes */
+/* Esconde visualmente o atalho de acessibilidade até que ele receba foco. */
 .skip-link{position:absolute;left:-9999px}
 
 @media (prefers-reduced-motion: reduce){*{animation-duration:0ms!important;transition-duration:0ms!important}}

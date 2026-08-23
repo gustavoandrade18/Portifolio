@@ -5,10 +5,9 @@
       "cover": "Imagens/projeto1/menu.png",
       "coverAlt": "Imagem do jogo Adaptação à Evolução",
       "paragraphs": [
-        "Adaptação à Evolução foi um jogo 2D desenvolvido para meu TCC no curso de <strong>jogos digitais</strong>. O jogo tem o propósito de explorar, de forma interativa e educativa, os conceitos da teoria da evolução biológica de Charles Darwin. O projeto combina mecânicas de gameplay baseadas em seleção natural, adaptação genética e estratégias alimentares, contextualizadas em diferentes períodos históricos da Terra.",
-        "A narrativa do jogo é estruturada em fases que representam eras geológicas reais, incluindo eventos como grandes extinções em massa, proporcionando um cenário dinâmico onde as criaturas precisam se adaptar para sobreviver. O jogador é responsável por escolher os descendentes mais aptos, influenciando diretamente o processo evolutivo da espécie, o que gera uma experiência estratégica e científica ao mesmo tempo.",
-        "Desenvolvido na linguagem C# com o motor Unity, o projeto destaca-se pela integração de princípios biológicos com design de jogos, promovendo o aprendizado sobre evolução e ecologia através da interação lúdica. O jogo também enfatiza a variabilidade genética como fator essencial para a adaptação, oferecendo um sistema que simula mutações e seleção natural dentro do ambiente virtual.",
-        "Este trabalho reflete a aplicação prática de conhecimentos teóricos em um produto digital, demonstrando habilidades em programação, design de jogos, e comunicação científica."
+        "Projeto de conclusão do curso técnico em <strong>Desenvolvimento de Jogos Digitais</strong>, desenvolvido para apresentar conceitos da evolução biológica de forma interativa. O jogo transforma temas como seleção natural, variabilidade genética e adaptação em mecânicas que influenciam diretamente a sobrevivência da espécie controlada pelo jogador.",
+        "A experiência é organizada em fases inspiradas em diferentes eras geológicas e eventos de extinção. Ao selecionar os descendentes mais aptos e definir estratégias de alimentação, o jogador interfere no processo evolutivo e acompanha as consequências de suas decisões ao longo da partida.",
+        "Desenvolvido em <strong>C# com Unity</strong>, o projeto envolveu programação de sistemas de jogo, construção de mecânicas, organização de fases e integração entre conteúdo científico e game design. O resultado demonstra a aplicação de conhecimentos técnicos na criação de uma experiência educativa com objetivos, regras e progressão bem definidos."
       ],
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/gustavoandrade18/Adapta-o-Evolu-o-TCC" },
@@ -25,9 +24,9 @@
       "cover": "Imagens/projeto2/telaInicial.png",
       "coverAlt": "Tela inicial do projeto EcoTrip Curitiba",
       "paragraphs": [
-        "EcoTrip Curitiba é um projeto visual interativo criado como parte de uma atividade acadêmica voltada à programação criativa. Desenvolvido na plataforma <strong>Processing</strong>, o projeto propõe uma experiência de guia turístico com foco ecológico, demonstrando como é possível explorar a cidade de Curitiba de forma consciente e respeitosa ao meio ambiente.",
-        "Através de gráficos gerados por código e interações simples com o usuário, o projeto apresenta pontos turísticos sustentáveis, incentivando práticas de turismo responsável. EcoTrip Curitiba une criatividade, código e educação ambiental em uma proposta acessível e visualmente envolvente.",
-        "<strong>Integrantes que participaram desse projeto: Gustavo Andrade, Alan Dlugosz, Geovana Estrela, Matheus, Rafael Engel</strong>"
+        "Aplicação visual interativa desenvolvida em <strong>Processing</strong> como parte de uma atividade acadêmica de programação criativa. O projeto funciona como um guia de turismo sustentável, apresentando alternativas para conhecer Curitiba com maior consciência ambiental.",
+        "A solução combina gráficos gerados por código, navegação interativa e conteúdo informativo sobre pontos turísticos e práticas de turismo responsável. O desenvolvimento permitiu aplicar fundamentos de programação, interação com o usuário e comunicação visual em uma experiência educativa.",
+        "<strong>Equipe:</strong> Gustavo Andrade, Alan Dlugosz, Geovana Estrela, Matheus e Rafael Engel."
       ],
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/gustavoandrade18/Projeto2" }
@@ -42,10 +41,10 @@
       "cover": "Imagens/projeto3/Tela Inicial.png",
       "coverAlt": "Tela inicial do projeto Do Lixo ao LUXO",
       "paragraphs": [
-        "Do Lixo ao LUXO é um projeto web colaborativo criado com o objetivo de informar e conscientizar o público sobre práticas sustentáveis, com foco na reciclagem de resíduos e na redução da poluição ambiental. O site apresenta conteúdos educativos, dicas práticas e orientações acessíveis para adotar um estilo de vida mais ecológico.",
-        "A ideia surgiu a partir da observação de um rio poluído na vizinhança de um dos integrantes, despertando o desejo de impactar positivamente a comunidade por meio da tecnologia. Cada membro da equipe foi responsável por uma parte do site, incluindo estrutura, conteúdo e estilo visual, promovendo um trabalho em equipe bem distribuído e colaborativo.",
-        "O projeto foi desenvolvido em HTML, CSS e JavaScript, com atenção à estética, navegação e clareza das informações, e demonstra a capacidade da equipe de aplicar conhecimentos técnicos em um contexto social relevante.",
-        "<strong>Integrantes que participaram desse projeto: Alan Dlugosz, Geovana Estrela, Matheus, Gustavo Andrade, Rafael Engel, Pedro</strong>"
+        "Projeto web colaborativo criado para conscientizar o público sobre reciclagem, descarte adequado de resíduos e redução da poluição ambiental. O site reúne conteúdos educativos, orientações e ações práticas em uma interface acessível e de fácil navegação.",
+        "A proposta surgiu a partir da observação de um problema ambiental real na comunidade de um dos integrantes. Com base nesse contexto, a equipe utilizou a tecnologia como meio de comunicação e educação, organizando o trabalho entre pesquisa, produção de conteúdo, estrutura das páginas e identidade visual.",
+        "Desenvolvido com <strong>HTML, CSS e JavaScript</strong>, o projeto possibilitou a aplicação de fundamentos de desenvolvimento web, organização de interfaces e colaboração em equipe em torno de um tema de impacto social.",
+        "<strong>Equipe:</strong> Alan Dlugosz, Geovana Estrela, Matheus, Gustavo Andrade, Rafael Engel e Pedro."
       ],
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/RafaelEngels/Projeto-3-Puc" }
@@ -59,21 +58,21 @@
       "cover": "Imagens/projeto4/organizador.png",
       "coverAlt": "Tela do bot de automação de arquivos",
       "paragraphs": [
-        "Este projeto foi desenvolvido como parte do meu processo de aprendizado em Python, com foco em manipulação de arquivos e automação de tarefas. O script tem como objetivo organizar automaticamente os arquivos de uma pasta, movendo-os para subpastas separadas com base em seus tipos (imagens, documentos, executáveis, etc.).",
-        "O usuário pode escolher organizar os arquivos na própria pasta original ou redirecioná-los para outra pasta de destino. O projeto fez uso de bibliotecas nativas do Python, como os e shutil, e contribuiu para o entendimento de estruturas condicionais, laços de repetição e manipulação de caminhos no sistema de arquivos.",
-        "Este trabalho demonstra a aplicação prática de conceitos fundamentais da linguagem Python em uma solução útil para o dia a dia, reforçando minha base na linguagem e no desenvolvimento de scripts automatizados."
+        "Script de automação desenvolvido em <strong>Python</strong> para organizar arquivos de maneira rápida e padronizada. A aplicação identifica diferentes formatos e distribui os arquivos automaticamente em subpastas por categoria, como imagens, documentos e executáveis.",
+        "O usuário pode realizar a organização no diretório original ou selecionar outro local como destino. A implementação utiliza as bibliotecas nativas <strong>os</strong> e <strong>shutil</strong> para percorrer diretórios, manipular caminhos e mover arquivos com base em regras predefinidas.",
+        "O projeto aplica fundamentos de programação e manipulação do sistema de arquivos na solução de uma tarefa recorrente, demonstrando o uso de Python para desenvolver ferramentas simples de produtividade e automação."
       ],
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/gustavoandrade18/autoBot" }
       ]
     },
     {
-      "title": "Batalha naval - Python",
+      "title": "Batalha Naval em Python",
       "cover": "Imagens/Projeto5/tabuleiro.png",
       "coverAlt": "Tabuleiro do projeto Batalha Naval em Python",
       "paragraphs": [
-        "Este projeto consiste em uma versão interativa do clássico jogo Batalha Naval, desenvolvida inteiramente em Python, com dois modos de jogo: Jogador vs Jogador e Jogador vs Computador (bot).",
-        "O jogo foi estruturado com foco na experiência de terminal, utilizando apenas bibliotecas nativas (random, time e os) e lógica pura de programação. O usuário pode definir o tamanho do tabuleiro (mínimo 10x10), posicionar diferentes tipos de navios manualmente e realizar ataques por coordenadas (como \"A5\")."
+        "Implementação do clássico jogo Batalha Naval desenvolvida em <strong>Python</strong> para execução no terminal. A aplicação oferece os modos Jogador contra Jogador e Jogador contra Computador, com controle de turnos, posicionamento de embarcações e ataques informados por coordenadas.",
+        "O projeto utiliza apenas bibliotecas nativas, como <strong>random</strong>, <strong>time</strong> e <strong>os</strong>. Sua estrutura contempla tabuleiros configuráveis a partir de 10 × 10, validação das entradas, gerenciamento do estado da partida e um adversário controlado pelo computador."
       ],
       "lists": [
         {
@@ -87,7 +86,7 @@
           ]
         },
         {
-          "heading": "Este projeto reforça conhecimentos em:",
+          "heading": "Competências aplicadas:",
           "items": [
             "Manipulação de listas bidimensionais (matrizes)",
             "Criação de sistemas de turno",
@@ -98,7 +97,7 @@
         }
       ],
       "extraParagraphs": [
-        "<strong>Integrantes que participaram desse projeto: Gustavo Andrade, Matheus</strong>"
+        "<strong>Equipe:</strong> Gustavo Andrade e Matheus."
       ],
       "links": [
         { "label": "Link do projeto", "url": "https://github.com/gustavoandrade18/Batalha-Naval" }
